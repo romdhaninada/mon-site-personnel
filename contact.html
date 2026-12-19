@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Mon Site Personnel - Contact</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+    <header>
+        <h1>Me Contacter</h1>
+        <p>Envoyez-moi un message par e-mail</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="langues.html">Langues</a></li>
+            <li><a href="objectifs.html">Objectifs</a></li>
+            <li><a href="livres.html">Livres</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html">Quizz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <div class="conteneur">
+        <section>
+            <h2>Formulaire de contact</h2>
+            <form action="nadaromdhani666@gmail.com" method="post">
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+                    <label for="nom">Votre nom :</label><br />
+                    <input type="text" name="nom" id="nom" placeholder="Ex : Nada" required /><br />
+
+                    <label for="email">Votre e-mail :</label><br />
+                    <input type="email" name="email" id="email" placeholder="Ex : nom@mail.com" required /><br />
+
+                    <label for="sujet">Sujet :</label><br />
+                    <input type="text" name="sujet" id="sujet" required /><br />
+
+                    <label for="message">Votre message :</label><br />
+                    <textarea name="message" id="message" rows="5" cols="40" required></textarea><br />
+
+                    <input type="submit" value="Envoyer" />
+                    <input type="reset" value="Effacer" />
+                </fieldset>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Mon Site Personnel - IIT</p>
+    </footer>
+</body>
+</html>

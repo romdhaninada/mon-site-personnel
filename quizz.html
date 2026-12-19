@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Mon Site Personnel - Quizz Mathématiques</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="js/quizz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Quizz Mathématiques</h1>
+        <p>Dérivées, primitives, calcul matriciel, Fourier et Laplace (15 questions)</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="langues.html">Langues</a></li>
+            <li><a href="objectifs.html">Objectifs</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html">Quizz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <div class="conteneur">
+        <section>
+            <h2>Répondez aux 15 questions</h2>
+            <form name="formQuizz">
+                <fieldset>
+                    <legend>Question 1 (Dérivées) : Quelle est la dérivée de f(x) = x³ + 2x ?</legend>
+                    <input type="radio" name="q1" value="a" /> 3x² + 2<br />
+                    <input type="radio" name="q1" value="b" /> 3x² + 2x<br />
+                    <input type="radio" name="q1" value="c" /> x² + 2
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 2 (Dérivées) : Quelle est la dérivée de f(x) = ln(x) pour x &gt; 0 ?</legend>
+                    <input type="radio" name="q2" value="a" /> eˣ<br />
+                    <input type="radio" name="q2" value="b" /> 1 / x<br />
+                    <input type="radio" name="q2" value="c" /> -1 / x²
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 3 (Dérivées) : Quelle est la dérivée de f(x) = cos(2x) ?</legend>
+                    <input type="radio" name="q3" value="a" /> 2 sin(2x)<br />
+                    <input type="radio" name="q3" value="b" /> -sin(2x)<br />
+                    <input type="radio" name="q3" value="c" /> -2 sin(2x)
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 4 (Primitives) : Quelle est une primitive de f(x) = 3x² ?</legend>
+                    <input type="radio" name="q4" value="a" /> 6x<br />
+                    <input type="radio" name="q4" value="b" /> x³<br />
+                    <input type="radio" name="q4" value="c" /> x³ / 3
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 5 (Primitives) : Quelle est une primitive de f(x) = e^(2x) ?</legend>
+                    <input type="radio" name="q5" value="a" /> (1/2) e^(2x)<br />
+                    <input type="radio" name="q5" value="b" /> 2 e^(2x)<br />
+                    <input type="radio" name="q5" value="c" /> e^(2x)
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 6 (Primitives) : Quelle est une primitive de f(x) = sin(x) ?</legend>
+                    <input type="radio" name="q6" value="a" /> cos(x)<br />
+                    <input type="radio" name="q6" value="b" /> -sin(x)<br />
+                    <input type="radio" name="q6" value="c" /> -cos(x)
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 7 (Matrices) : Quel est le déterminant de la matrice 2×2 [[2, 3], [1, 4]] ?</legend>
+                    <input type="radio" name="q7" value="a" /> 11<br />
+                    <input type="radio" name="q7" value="b" /> 5<br />
+                    <input type="radio" name="q7" value="c" /> -5
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 8 (Matrices) : À quelle condition le produit matriciel A × B est-il défini ?</legend>
+                    <input type="radio" name="q8" value="a" /> Le nombre de colonnes de A est égal au nombre de lignes de B<br />
+                    <input type="radio" name="q8" value="b" /> Le nombre de lignes de A est égal au nombre de lignes de B<br />
+                    <input type="radio" name="q8" value="c" /> A et B doivent toujours être des matrices carrées
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 9 (Matrices) : Quelle est la trace de la matrice diagonale [[3, 0, 0], [0, -1, 0], [0, 0, 5]] ?</legend>
+                    <input type="radio" name="q9" value="a" /> 9<br />
+                    <input type="radio" name="q9" value="b" /> -15<br />
+                    <input type="radio" name="q9" value="c" /> 7
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 10 (Matrices) : Une matrice carrée A est inversible si et seulement si :</legend>
+                    <input type="radio" name="q10" value="a" /> det(A) = 0<br />
+                    <input type="radio" name="q10" value="b" /> det(A) ≠ 0<br />
+                    <input type="radio" name="q10" value="c" /> tr(A) = 1
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 11 (Laplace) : Quelle est la transformée de Laplace de f(t) = 1 (pour p &gt; 0) ?</legend>
+                    <input type="radio" name="q11" value="a" /> 1 / p<br />
+                    <input type="radio" name="q11" value="b" /> 1 / p²<br />
+                    <input type="radio" name="q11" value="c" /> p
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 12 (Laplace) : Quelle est la transformée de Laplace de f(t) = e^(at) (pour p &gt; a) ?</legend>
+                    <input type="radio" name="q12" value="a" /> 1 / (p + a)<br />
+                    <input type="radio" name="q12" value="b" /> 1 / (p - a)<br />
+                    <input type="radio" name="q12" value="c" /> a / (p - a)
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 13 (Laplace) : Quelle est la transformée de Laplace de f(t) = t (pour p &gt; 0) ?</legend>
+                    <input type="radio" name="q13" value="a" /> 1 / p<br />
+                    <input type="radio" name="q13" value="b" /> 2 / p³<br />
+                    <input type="radio" name="q13" value="c" /> 1 / p²
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 14 (Fourier) : Pour une fonction périodique paire, quels coefficients de sa série de Fourier sont tous nuls ?</legend>
+                    <input type="radio" name="q14" value="a" /> Les coefficients b_n (termes en sinus)<br />
+                    <input type="radio" name="q14" value="b" /> Les coefficients a_n (termes en cosinus)<br />
+                    <input type="radio" name="q14" value="c" /> Le coefficient a_0 uniquement
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 15 (Fourier) : Quel est le rôle principal de la transformée de Fourier ?</legend>
+                    <input type="radio" name="q15" value="a" /> Calculer le déterminant d'une matrice<br />
+                    <input type="radio" name="q15" value="b" /> Passer du domaine temporel au domaine fréquentiel<br />
+                    <input type="radio" name="q15" value="c" /> Résoudre uniquement des équations du premier degré
+                </fieldset>
+
+                <input type="button" value="Valider" onclick="corriger(formQuizz)" />
+                <input type="reset" value="Effacer" />
+            </form>
+
+            <br />
+            <h2>Résultat et correction</h2>
+            <textarea id="resultat" rows="19" cols="65" readonly></textarea>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Mon Site Personnel - IIT</p>
+    </footer>
+</body>
+</html>
